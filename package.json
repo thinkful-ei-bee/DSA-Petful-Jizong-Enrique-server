@@ -10,9 +10,9 @@
   "license": "UNLICENSED",
   "main": "server.js",
   "scripts": {
-    "dev": "nodemon src/server.js",
+    "dev": "node init && nodemon src/server.js",
     "test": "mocha --require test/setup.js",
-    "start": "nodemon src/server.js",    
+    "start": "node init && nodemon src/server.js",
     "deploy": "git push heroku master"
   },
   "dependencies": {
